@@ -14,3 +14,4 @@ General Tips:
 3. Don't make assumptions. If you do not know, ask!
 4. Smile!
 
+Reference: https://medium.com/always-be-coding/abc-always-be-coding-d5f8051afce2
